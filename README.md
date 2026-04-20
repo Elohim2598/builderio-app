@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# builder.dev — Next.js + Builder.io
+
+A modern headless CMS demo built with **Next.js 15 App Router** and **Builder.io**.
 
 ## Getting Started
 
